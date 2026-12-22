@@ -1,0 +1,16 @@
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+*credentials*
+*secret*
+build/
+install/
+log/
+__pycache__/
+*.pyc
+*.db3
+*.mcap
